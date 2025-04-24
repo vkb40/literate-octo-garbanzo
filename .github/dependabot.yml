@@ -5,13 +5,13 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-  # Keep GitHub Actions up-to-date
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "daily"
   # Keep Docker dependencies up-to-date
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
       interval: "monthly"
+  # Keep GitHub Actions up-to-date
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
